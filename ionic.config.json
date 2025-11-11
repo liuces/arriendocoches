@@ -1,0 +1,7 @@
+{
+  "name": "arriendocoches",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
